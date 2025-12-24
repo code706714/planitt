@@ -1,0 +1,58 @@
+name: planit
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  gap: ^3.0.1
+  go_router: ^17.0.0
+  smooth_page_indicator: ^1.2.1
+  google_fonts: ^4.0.3
+  firebase_core: ^4.2.1
+  pinput: ^5.0.2
+  lottie: ^3.3.2
+  flutter_bloc: ^9.1.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  phone_email_auth: ^0.0.6
+  email_auth: ^2.0.0
+  email_otp: ^3.0.2
+  intl: ^0.20.2
+  equatable: ^2.0.7
+  google_sign_in: ^7.2.0
+  flutter_svg: ^2.2.3
+ 
+
+dev_dependencies:
+  flutter_test:
+   sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+   - assets/images/
+  
+  # example3:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
